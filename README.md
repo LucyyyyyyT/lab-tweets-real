@@ -1,22 +1,20 @@
-# www.trumptwitterarchive.com
+# Project Results 
 
-This repo will automatically update once every hour.
+## Table 
+| phrase            | percent of tweets |
+| ----------------- | ----------------- |
+|              daca | 000.17            |
+|         fake news | 000.92            |
+|  mainstream media | 000.06            |
+|            mexico | 000.55            |
+|             obama | 007.47            |
+|            russia | 001.13            |
+|             trump | 038.35            |
+|              wall | 000.91            |
 
-Only the condensed_2017.json.zip and master_2017.json.zip will change. 
+**Description:** This is my table 
 
-Favorite counts and retweet counts will be updated for the latest 100 tweets.
+## Image 
+![Program Output](table.png)
 
-Example data from the condensed JSON files:
-
-  {
-    "source": "Twitter for iPhone",
-    "id_str": "838899465390018560",
-    "text": "I am a monster-man!",
-    "created_at": "Mon Mar 06 23:49:53 +0000 2017",
-    "retweet_count": 8021,
-    "in_reply_to_user_id_str": null,
-    "favorite_count": 33632,
-    "is_retweet": false
-  }
-  
-The master JSON files contain the full response from Twitter's API. Some of the files are quite large and unwieldy.
+**Description:** This is my results
